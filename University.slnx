@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="University/University.csproj" />
+  <Project Path="Universsity.Core/Universsity.Core.csproj" Id="833193a3-6dce-4895-af73-a7a965793d57" />
+  <Project Path="Universsity.Tests/Universsity.Tests.csproj" Id="8e7bb0fc-28a2-4c5c-8de3-f607cf22d5d6" />
+</Solution>
